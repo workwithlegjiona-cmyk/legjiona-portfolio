@@ -209,6 +209,8 @@ const L = {
   ytMR:'https://www.youtube.com/@MesRreshtavePodcast',
   li:'https://al.linkedin.com/in/legjiona-gjergji-3994273b9',
   hub:'https://ai-marketing-hub-swart.vercel.app/',
+  fyp:'https://find-your-people-alpha.vercel.app/',
+  historia:'https://historia-e-shqiperise.vercel.app/',
   reelsMM:['DdrloqKjJvP','DYnV9jMOgkM','DXwGersMKBj','DbTLisbqSOl','DbbHNfzNd7H'],
   reelsSales:['DbTLisbqSOl','DbWNFpbsrmk','DbYx-ofsFYZ','DbbWuhyscqN','Dbd7jbGMjjE','DbggRviMrRa'],
   serialReels:['DUxhG4RiIwz','DU5p9I_DDsu'],
@@ -409,6 +411,10 @@ const VIEWS = {
       body:{sq:'Website për marketing dhe Social Media Management.',en:'Website for marketing and Social Media Management.'},
       media:slot(dir('03_ai/ai-marketing-hub/screenshot'),'AI Marketing Hub',{ar:'16/9'}),
       btns:btn(L.hub,t(UI.visit),true)})}
+    ${card({title:'Kujtesa e Shqiponjës',meta:{sq:'Website · Historia e Shqipërisë · 2026',en:'Website · History of Albania · 2026'},
+      body:{sq:'Website interaktiv për historinë e Shqipërisë: filma dokumentarë, monumente e vepra, piktura dhe libra.',en:'An interactive website about the history of Albania: documentaries, monuments and works, paintings and books.'},
+      media:slot(dir('03_ai/historia-e-shqiperise/screenshot'),'Kujtesa e Shqiponjës',{ar:'16/9'}),
+      btns:btn(L.historia,t(UI.visit),true)})}
     ${card({title:'Mes Rreshtave Podcast',meta:{sq:'Podcast · 2026 – në vazhdim',en:'Podcast · 2026 – present'},
       body:{sq:'Faqe dhe koncept podcast-i i fokusuar te librat, bisedat dhe përmbajtja “Mes Rreshtave”.',en:'A page and podcast concept focused on books, conversations and the “Mes Rreshtave” content.'},
       media:slot(dir('03_ai/mes-rreshtave/cover'),'Mes Rreshtave',{ar:'16/9'}),
@@ -452,6 +458,10 @@ const VIEWS = {
  startups(p){
   return head(p,{sq:'Planeti i Startup-eve',en:'Startups Planet'},{sq:'Ide, produkte dhe projekte sipërmarrëse.',en:'Ideas, products and entrepreneurial projects.'})+
   `<div class="grid">
+    ${card({title:'Find Your People',meta:{sq:'Platformë komuniteti · 2026',en:'Community platform · 2026'},
+      body:{sq:'Një hapësirë ku takon njerëz me interesa të ngjashme, ndërton lidhje të vërteta dhe bëhesh pjesë e diçkaje më të madhe.',en:'A space to meet people with similar interests, build real connections and become part of something bigger.'},
+      media:slot(dir('07_startups/find-your-people/screenshot'),'Find Your People',{ar:'16/9'}),
+      btns:btn(L.fyp,t(UI.visit),true)})}
     ${card({title:'ML Cinema',meta:{sq:'Film / AI / Creative Production · 2026',en:'Film / AI / Creative Production · 2026'},
       body:{sq:'Projekt kreativ për filmmaking, visual storytelling dhe prodhim me asistencë të AI.',en:'Creative project for filmmaking, visual storytelling and AI-assisted production.'},
       media:slot(dir('04_business/ml-cinema/logo'),'Logo ML Cinema',{logo:true,bg:'#000',ar:'16/9'}),
